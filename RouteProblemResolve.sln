@@ -3,11 +3,11 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.9.34701.34
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TestTask.Run", "TestTask.Run\TestTask.Run.csproj", "{1D81D17D-2AE5-45D0-A895-0FB2A27A41B0}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RouteProblemResolve.Console", "RouteProblemResolve.Console\RouteProblemResolve.Console.csproj", "{1D81D17D-2AE5-45D0-A895-0FB2A27A41B0}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestTask.RouteProblem", "TestTask.RouteProblem\TestTask.RouteProblem.csproj", "{0D833026-C4A0-439B-BD57-48197FD6360B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RouteProblemResolve", "RouteProblemResolve\RouteProblemResolve.csproj", "{0D833026-C4A0-439B-BD57-48197FD6360B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestTask.Tests", "TestTask.Tests\TestTask.Tests.csproj", "{C1B4640A-77DB-4D93-ABE2-C0338B58D5BD}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RouteProblemResolve.Tests", "RouteProblemResolve.Tests\RouteProblemResolve.Tests.csproj", "{C1B4640A-77DB-4D93-ABE2-C0338B58D5BD}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
